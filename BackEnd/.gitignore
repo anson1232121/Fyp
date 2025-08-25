@@ -1,0 +1,29 @@
+# Database files
+test.db
+*.db
+
+# Cache files
+cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Python virtual environment
+venv/
+env/
+myenv/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

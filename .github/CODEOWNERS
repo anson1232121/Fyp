@@ -1,0 +1,57 @@
+# Code Owners for Movie Recommendation System
+# This file defines who should review specific parts of the codebase
+# Learn more: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners - these users will be requested for review on all PRs
+* @me
+
+# Backend code ownership
+/BackEnd/ @me
+/BackEnd/routers/ @me
+/BackEnd/models.py @me
+/BackEnd/database.py @me
+/BackEnd/recommenders.py @me
+/BackEnd/advanced_recommenders.py @me
+/BackEnd/evaluation.py @me
+
+# Frontend code ownership
+/frontend/ @me
+/frontend/src/components/ @me
+/frontend/src/pages/ @me
+/frontend/src/hooks/ @me
+
+# Configuration and infrastructure
+/.github/ @me
+/docker* @me
+/Dockerfile* @me
+/docker-compose* @me
+/vercel.json @me
+
+# Database and migrations
+/BackEnd/alembic/ @me
+/BackEnd/alembic.ini @me
+/BackEnd/models.py @me
+
+# Documentation
+*.md @me
+/docs/ @me
+
+# Security sensitive files
+/BackEnd/settings.py @me
+/BackEnd/routers/auth.py @me
+/.env* @me
+/requirements.txt @me
+/package.json @me
+/package-lock.json @me
+
+# Testing
+/BackEnd/tests/ @me
+/frontend/src/**/*.test.* @me
+/frontend/src/**/*.spec.* @me
+pytest.ini @me
+
+# Build and deployment
+/.github/workflows/ @me
+/BackEnd/Makefile @me
+/frontend/vite.config.ts @me
+/frontend/tsconfig*.json @me

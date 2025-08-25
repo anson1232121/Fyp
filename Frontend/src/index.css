@@ -1,0 +1,37 @@
+/* Tailwind CSS base import for global styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+/* Premium shadows and subtle neon glow helpers */
+.shadow-soft {
+  box-shadow: 0 10px 30px -12px rgba(59, 130, 246, 0.25);
+}
+.shadow-glow-blue {
+  box-shadow: 0 0 0 1px rgba(59,130,246,0.25), 0 15px 45px -20px rgba(59,130,246,0.45);
+}
+
+/* Smooth scrolling behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Divider utility for glass cards */
+.glass-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0) 100%);
+}
+
+/* Mask gradient for edge fade effects */
+.mask-edge {
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}

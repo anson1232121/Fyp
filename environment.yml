@@ -1,0 +1,20 @@
+name: fyp
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - faiss-cpu
+  - pytorch
+  - torchvision
+  - cpuonly
+  - lightfm
+  - pip
+  - pip:
+    - tmdbv3api
+    - tqdm
+    - requests
+    - sentence-transformers
